@@ -1,13 +1,24 @@
 # Навыки YAxUnit
 
-Навыки и правила для модульных тестов [YAxUnit](https://bia-technologies.github.io/yaxunit/).
+Навык помогает писать модульные тесты [YAxUnit](https://bia-technologies.github.io/yaxunit/), регистрировать их в тестовом расширении и настраивать прогон.
 
-| | Cursor | GitHub Copilot | Claude Code |
-| --- | --- | --- | --- |
-| навык | `.cursor/skills/yaxunit` | `.github/skills/yaxunit` | `.claude/skills/yaxunit` |
-| правило | `.cursor/rules/*.mdc` | `.github/instructions/*.instructions.md` | `.claude/rules/*.md` |
+## Установка
 
-Скопируй каталоги `skills/` и `rules/` по таблице выше.
+Запустите команду в корне проекта и выберите агентов.
+
+```sh
+npx skills add yellow-hammer/skills-yaxunit
+```
+
+Для [Skills CLI](https://github.com/vercel-labs/skills) нужны Git и Node.js 22.20 или новее. Cursor и Codex используют одну папку `.agents/skills/`. При выборе Claude Code утилита по умолчанию создаёт в `.claude/skills/` символические ссылки на оригиналы.
+
+## Что входит в набор
+
+Навыки описывают порядок работы над задачей. [Правила](rules/) задают требования к изменениям в файлах с подходящей маской. Для их применения вызывать навык не требуется. Skills CLI устанавливает только навыки.
+
+| Навык | Для каких задач | Правило |
+| --- | --- | --- |
+| [yaxunit](skills/yaxunit/SKILL.md) | Регистрация тестов в общих модулях расширения, подготовка данных и проверка отчёта | [Тестовый модуль](rules/yaxunit-tests.mdc) |
 
 ## Лицензия
 
